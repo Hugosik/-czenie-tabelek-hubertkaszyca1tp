@@ -1,0 +1,22 @@
+body {
+    background-color: white;
+}
+
+.kontener {
+    display: flex;
+    gap: 40px;
+    margin-top: 50px;
+}
+
+table {
+    border-collapse: collapse;
+    border: 1px solid black;
+    text-align: center;
+}
+
+td, th {
+    border: 1px solid black;
+    width: 100px;
+    height: 30px;
+}   
+
